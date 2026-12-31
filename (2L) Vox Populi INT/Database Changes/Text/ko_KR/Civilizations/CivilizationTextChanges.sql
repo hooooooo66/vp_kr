@@ -21,11 +21,11 @@ SET Text = '[COLOR_POSITIVE_TEXT]역사적 사건[ENDCOLOR]이 일어날 때 [IC
 WHERE Tag = 'TXT_KEY_TRAIT_LAND_TRADE_GOLD2';
 
 UPDATE Language_ko_KR
-SET Text = '아라비아의 고유 건물로 {TXT_KEY_BUILDING_MARKET}을 대체합니다. {TXT_KEY_BUILDING_BAZAAR_DESC}는 {TXT_KEY_BUILDING_MARKET}의 보너스에 더해, [ICON_RESEARCH] 과학 및 [ICON_PEACE] 신앙을 생성하고, [ICON_CARAVAN] 지상 교역로를 강화하며 [ICON_INTERNATIONAL_TRADE] 교역로 완료 시 역사적 사건을 생성하고 강화합니다.'
+SET Text = '바자는 게임 초반에 상당한 [ICON_RESEARCH] 과학과 [ICON_PEACE] 신앙 산출량을 제공합니다. 건설한 뒤에는 이 도시에서 [ICON_INTERNATIONAL_TRADE] 국제 교역로를 보내 완료 시 역사적 사건을 발동시키세요. 이는 수도에 추가 산출량을 제공하는 고유 능력과 뛰어난 시너지를 이룹니다. 이러한 강력한 시너지를 고려해, 초반 불가사의처럼 추가 교역로를 제공하는 요소들을 우선 확보하는 것이 좋습니다.'
 WHERE Tag = 'TXT_KEY_BUILDING_BAZAAR_STRATEGY';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_UNIT_ARABIAN_CAMELARCHER}은 아라비아의 고유 유닛으로 {TXT_KEY_UNIT_HEAVY_SKIRMISHER}을 대체합니다. 훈련에 {TXT_KEY_RESOURCE_HORSES} 자원을 요구하지 않습니다. 이 유닛은 자신과 인접한 적 무리에게 광역 피해를 줄 수 있습니다. 말을 타는 일반 산악병 유닛들과 달리, {TXT_KEY_UNIT_ARABIAN_CAMELARCHER}은 사막 지형을 손쉽게 이동할 수 있습니다. 게다가 아라비아가 선호하는 지형(사막)에서는 전투력이 증가합니다. 따라서 이 유닛들을 대량으로 운용한다면, 강력한 적군을 상대로도 사막 지역을 훌륭히 방어하거나 공격해 들어갈 수 있을 것입니다.'
+SET Text = '낙타궁병은 [ICON_RES_HORSE] 말 자원을 요구하지 않으므로 중산병보다 대량 생산하기 쉬우며, 남은 [ICON_RES_HORSE] 말은 기사 생산에 아껴 둘 수 있습니다. 말을 타는 산병 유닛과 달리 낙타궁병은 [COLOR_POSITIVE_TEXT]사막 침투병[ENDCOLOR] 승급 덕분에 사막을 손쉽게 이동하고 전투력이 증가합니다.[NEWLINE][NEWLINE]속도를 활용해 적 유닛의 측면을 치고 치고 빠지는 전술을 구사할 수 있도록 가능한 한 사막과 개활지에서 싸우세요. [COLOR_POSITIVE_TEXT]광역 I[ENDCOLOR] 승급 덕분에 밀집한 적 부대의 체력을 깎아내는 데도 유용합니다.'
 WHERE Tag = 'TXT_KEY_UNIT_ARABIAN_CAMELARCHER_STRATEGY';
 
 --------------------
