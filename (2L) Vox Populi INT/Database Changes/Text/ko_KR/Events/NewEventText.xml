@@ -1390,7 +1390,7 @@
 			<Text>[COLOR_POSITIVE_TEXT]이 도시에서 생산되는 [ICON_GOLD] 골드, [ICON_RESEARCH] 과학, [ICON_CULTURE] 문화의 10%를 훔칩니다. 15턴 동안 지속됩니다 (표준 속도).[NEWLINE]이 도시는 [ICON_CAPITAL] 수도일 수 없습니다.[NEWLINE]식별 확률 5% / 처치 확률 5%</Text>
 		</Row>
 		<Row Tag="TXT_KEY_ESPIONAGE_EVENT_CHOICE_CITY_INFILTRATE_HELP">
-			<Text>{5_Duration}간 도시 [ICON_GOLD] 골드, [ICON_RESEARCH] 과학, [ICON_CULTURE] 문화 생산량의 10%를 [COLOR_POSITIVE_TEXT]훔칩니다[ENDCOLOR]..</Text>
+			<Text>{5_Duration}간 도시 [ICON_GOLD] 골드, [ICON_RESEARCH] 과학, [ICON_CULTURE] 문화 생산량의 10%를 [COLOR_POSITIVE_TEXT]훔칩니다[ENDCOLOR].</Text>
 		</Row>
 		<Row Tag="TXT_KEY_ESPIONAGE_EVENT_CHOICE_CITY_INFILTRATE_EFFECT">
 			<Text>시장실의 내부 고발자가 있습니다: 매 턴 [ICON_GOLD] 골드, [ICON_RESEARCH] 과학, [ICON_CULTURE] 문화 생산량의 10%가 도둑맞습니다. {5_Duration}</Text>
