@@ -1192,7 +1192,7 @@
 			<Text>개척자</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_FRONTIERSMAN_HELP">
-			<Text>두 문명의 [COLOR_POSITIVE_TEXT]국경[ENDCOLOR]을 포함하는 타일에서 [ICON_STRENGTH] 전투력 +40% 증가</Text>
+			<Text>두 문명의 [COLOR_POSITIVE_TEXT]국경[ENDCOLOR]을 포함하는 타일에서 [ICON_STRENGTH] 전투력 +60% 증가</Text>
 		</Row>
 
 		<Row Tag="TXT_KEY_PROMOTION_SCHUTZENKONIG">
