@@ -82,7 +82,7 @@ UPDATE Language_ko_KR
 SET Text = '[COLOR_YELLOW]위대한 기술자[ENDCOLOR]'
 WHERE Tag = 'TXT_KEY_SPECIALISTSANDGP_GREATENGINEER_HEADING3_TITLE';
 UPDATE Language_ko_KR
-SET Text = '[COLOR_CYAN]특수 시설: 제조소[ENDCOLOR][NEWLINE]위대한 기술자를 사용하여 제조소를 만들 수 있습니다. 제조소는 [COLOR_YELLOW]인접 보너스를 가진 모든 시설에서 시설로 계산되며[ENDCOLOR] 많은 [ICON_PRODUCTION] 생산을 공급합니다.[NEWLINE][NEWLINE][COLOR_CYAN]특수 능력: 생산 가속[ENDCOLOR][NEWLINE]위대한 기술자를 도시의 생산 가속을 위해 사용할 수 있습니다. [COLOR_YELLOW]가속하면 가장 생산이 높은 도시의 최근 ' || (SELECT BaseProductionTurnsToCount FROM Units WHERE Type = 'UNIT_ENGINEER') || '턴 분량의 생산을 제공합니다. 보유한 제조소마다 생산 가속의 효과가 ' || (SELECT Amount FROM Unit_ScalingFromOwnedImprovements WHERE ImprovementType = 'IMPROVEMENT_MANUFACTORY' AND UnitType = 'UNIT_ENGINEER') || '% 증가합니다.[ENDCOLOR][NEWLINE][NEWLINE]'
+SET Text = '[COLOR_CYAN]특수 시설: 제조소[ENDCOLOR][NEWLINE]위대한 기술자를 사용하여 제조소를 만들 수 있습니다. [COLOR_YELLOW]자원 위에 건설하면 해당 자원을 연결하며, 사치 자원이라면 복사본 1개를 추가로, 전략 자원이라면 +50%의 추가 복사본을 제공합니다[ENDCOLOR]. 시민이 배치되면 많은 [ICON_PRODUCTION] 생산을 공급합니다.[NEWLINE][NEWLINE][COLOR_CYAN]특수 능력: 생산 가속[ENDCOLOR][NEWLINE]위대한 기술자를 도시의 생산 가속을 위해 사용할 수 있습니다. [COLOR_YELLOW]가속하면 가장 생산이 높은 도시의 최근 ' || (SELECT BaseProductionTurnsToCount FROM Units WHERE Type = 'UNIT_ENGINEER') || '턴 분량의 생산을 제공합니다. 보유한 제조소마다 생산 가속의 효과가 ' || (SELECT Amount FROM Unit_ScalingFromOwnedImprovements WHERE ImprovementType = 'IMPROVEMENT_MANUFACTORY' AND UnitType = 'UNIT_ENGINEER') || '% 증가합니다.[ENDCOLOR][NEWLINE][NEWLINE]'
 WHERE Tag = 'TXT_KEY_SPECIALISTSANDGP_GREATENGINEER_HEADING3_BODY';
 
 UPDATE Language_ko_KR
