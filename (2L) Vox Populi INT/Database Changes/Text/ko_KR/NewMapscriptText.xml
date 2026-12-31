@@ -65,166 +65,166 @@
 		</Row>
 
 		<!-- Map Options for Continental Drift -->
-		<Row Tag="TXT_KEY_MAP_OPTION_MAP_RATIO">
+		<Row Tag="TXT_KEY_MAP_OPTION_MAP_RATIO_VP">
 			<Text>맵 비율</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_MODIFIER">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_MODIFIER_VP">
 			<Text>맵 크기 조정자</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_MODIFIER_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_MODIFIER_HELP_VP">
 			<Text>맵 크기를 변경합니다. 이는 또한 총 땅의 양에도 영향을 미칩니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_OCEAN_RIFTS">
+		<Row Tag="TXT_KEY_MAP_OPTION_OCEAN_RIFTS_VP">
 			<Text>바다 균열</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_OCEAN_RIFTS_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_OCEAN_RIFTS_HELP_VP">
 			<Text>이 옵션을 활성화하면 지도는 남북 방향의 해양 열곡으로 분리된 두 부분으로 나뉘게 됩니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_ARCTIC_OCEAN_WIDTH">
+		<Row Tag="TXT_KEY_MAP_OPTION_ARCTIC_OCEAN_WIDTH_VP">
 			<Text>극지방 해양 크기</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_ARCTIC_OCEAN_WIDTH_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_ARCTIC_OCEAN_WIDTH_HELP_VP">
 			<Text>지도의 최북단과 최남단에 있는 극지방 해양의 크기를 조정합니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_ISLANDS_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_ISLANDS_HELP_VP">
 			<Text>작은 섬의 개수에 영향을 미칩니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_PLATE_MOTION">
+		<Row Tag="TXT_KEY_MAP_OPTION_PLATE_MOTION_VP">
 			<Text>판 동작</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_PLATE_MOTION_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_PLATE_MOTION_HELP_VP">
 			<Text>지각판의 이동 속도에 영향을 미칩니다. 이동 속도가 빠를수록 산맥이 더 높고 빈번하게 형성되며, 해저 열곡도 더 깊어집니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_CONTINENTS">
+		<Row Tag="TXT_KEY_MAP_OPTION_CONTINENTS_VP">
 			<Text>토지 응집력</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_CONTINENTS_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_CONTINENTS_HELP_VP">
 			<Text>대륙판의 응집 정도에 영향을 미칩니다. 대륙판 응집력이 높으면 대륙이 적고 크기가 큰 대륙들이 많이 나타나는 지도가 됩니다. 반대로 대륙판 응집력이 낮으면 크기가 작은 대륙들이 많이 나타나는 지도가 됩니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_LAND">
+		<Row Tag="TXT_KEY_MAP_OPTION_LAND_VP">
 			<Text>토지 양</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_LAND_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_LAND_HELP_VP">
 			<Text>지도상의 전체 토지 면적을 변경합니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_PLATES">
+		<Row Tag="TXT_KEY_MAP_OPTION_PLATES_VP">
 			<Text>판 개수</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_PLATES_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_PLATES_HELP_VP">
 			<Text>지도 생성에 사용될 지각판의 개수에 영향을 미칩니다. 지각판의 수가 많을수록 더 복잡한 구조가 생성됩니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_COASTAL_START">
+		<Row Tag="TXT_KEY_MAP_OPTION_COASTAL_START_VP">
 			<Text>강제 해안 시작</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_COASTAL_START_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_COASTAL_START_HELP_VP">
 			<Text>가능한 경우 모든 문명이 해안에 시작하도록 강제합니다.</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_START_PLACEMENT">
+		<Row Tag="TXT_KEY_MAP_OPTION_START_PLACEMENT_VP">
 			<Text>시작 위치 배치</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_START_PLACEMENT_HELP">
+		<Row Tag="TXT_KEY_MAP_OPTION_START_PLACEMENT_HELP_VP">
 			<Text>주요 문명의 시작 위치에 영향을 미치는 지역 분할 방법을 선택합니다.</Text>
 		</Row>
 
-		<Row Tag="TXT_KEY_MAP_OPTION_SQUARED">
+		<Row Tag="TXT_KEY_MAP_OPTION_SQUARED_VP">
 			<Text>정사각형</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SQUARISH">
+		<Row Tag="TXT_KEY_MAP_OPTION_SQUARISH_VP">
 			<Text>사각형에 가까운</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_RECTANGULAR">
+		<Row Tag="TXT_KEY_MAP_OPTION_RECTANGULAR_VP">
 			<Text>사각형 (보통)</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_WIDE_RECTANGULAR">
+		<Row Tag="TXT_KEY_MAP_OPTION_WIDE_RECTANGULAR_VP">
 			<Text>넓은 사각형</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_RECTILINEAR">
+		<Row Tag="TXT_KEY_MAP_OPTION_RECTILINEAR_VP">
 			<Text>직선형</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_80">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_80_VP">
 			<Text>압축된 - 80%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_85">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_85_VP">
 			<Text>좁은 - 85%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_90">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_90_VP">
 			<Text>줄인 - 90%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_95">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_95_VP">
 			<Text>작은 - 95%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_100">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_100_VP">
 			<Text>보통 - 100%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_105">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_105_VP">
 			<Text>추가 - 105%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_110">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_110_VP">
 			<Text>확장된 - 110%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_115">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_115_VP">
 			<Text>매우 큰 - 115%</Text>
 		</Row>
-		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_120">
+		<Row Tag="TXT_KEY_MAP_OPTION_SIZE_120_VP">
 			<Text>거대한 - 120%</Text>
-		</Row><Row Tag="TXT_KEY_MAP_OPTION_TIGHT">
+		</Row><Row Tag="TXT_KEY_MAP_OPTION_TIGHT_VP">
             <Text>좁게</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_NARROW">
+        <Row Tag="TXT_KEY_MAP_OPTION_NARROW_VP">
             <Text>가늘게</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_WIDE">
+        <Row Tag="TXT_KEY_MAP_OPTION_WIDE_VP">
             <Text>넓게</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_NONE">
+        <Row Tag="TXT_KEY_MAP_OPTION_NONE_VP">
             <Text>없음</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_FEW">
+        <Row Tag="TXT_KEY_MAP_OPTION_FEW_VP">
             <Text>매우 적음</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_LESS">
+        <Row Tag="TXT_KEY_MAP_OPTION_LESS_VP">
             <Text>적음</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_MORE">
+        <Row Tag="TXT_KEY_MAP_OPTION_MORE_VP">
             <Text>많음</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_MUCH_MORE">
+        <Row Tag="TXT_KEY_MAP_OPTION_MUCH_MORE_VP">
             <Text>매우 많음</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_SHALLOW">
+        <Row Tag="TXT_KEY_MAP_OPTION_SHALLOW_VP">
             <Text>얕게</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_EXTREME">
+        <Row Tag="TXT_KEY_MAP_OPTION_EXTREME_VP">
             <Text>극심함</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_SLOW">
+        <Row Tag="TXT_KEY_MAP_OPTION_SLOW_VP">
             <Text>느림</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_AVERAGE">
+        <Row Tag="TXT_KEY_MAP_OPTION_AVERAGE_VP">
             <Text>보통</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_FAST">
+        <Row Tag="TXT_KEY_MAP_OPTION_FAST_VP">
             <Text>빠름</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_RAMMING_SPEED">
+        <Row Tag="TXT_KEY_MAP_OPTION_RAMMING_SPEED_VP">
             <Text>충돌 속도로!</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_FRAGMENTED">
+        <Row Tag="TXT_KEY_MAP_OPTION_FRAGMENTED_VP">
             <Text>파편화됨</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_BALANCED">
+        <Row Tag="TXT_KEY_MAP_OPTION_BALANCED_VP">
             <Text>균형 잡힘</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_CLUSTERED">
+        <Row Tag="TXT_KEY_MAP_OPTION_CLUSTERED_VP">
             <Text>군집형</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_CONTIGUOUS">
+        <Row Tag="TXT_KEY_MAP_OPTION_CONTIGUOUS_VP">
             <Text>인접형</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_ANY_CONTINENTS">
+        <Row Tag="TXT_KEY_MAP_OPTION_ANY_CONTINENTS_VP">
             <Text>모든 대륙</Text>
         </Row>
-        <Row Tag="TXT_KEY_MAP_OPTION_LARGEST_LANDMASS">
+        <Row Tag="TXT_KEY_MAP_OPTION_LARGEST_LANDMASS_VP">
             <Text>최대 육지</Text>
         </Row>
 
