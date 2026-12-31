@@ -6,7 +6,7 @@ SET Text = '지상 군사 유닛이 [COLOR_POSITIVE_TEXT]{TXT_KEY_PROMOTION_SENT
 WHERE Tag = 'TXT_KEY_TRAIT_RIVER_EXPANSION';
 
 UPDATE Language_ko_KR
-SET Text = '미니트맨은 탄막 I 승급 덕분에 사거리 승급을 해제하는 데 필요한 경험치가 50% 적어 매우 강력합니다. 험난한 지형 무시와 결합하면 다수의 미니트맨을 신속하게 배치하고 원거리 반격으로부터 안전하면서 도시나 유닛을 여러 번 공격할 수 있습니다. 황금기 점수를 얻으려면 유닛들을 반드시 이들로 끝내세요. 미니트맨은 험난한 지형에서 후퇴하여 같은 턴에 공격할 수 있으므로 방어에도 뛰어납니다.[NEWLINE][NEWLINE]탄막 승급 트리는 사거리 승급에 쉽게 접근할 수 있어 강력히 추천됩니다. 근접 및 공성 유닛을 희생하여 미니트맨을 군대의 핵심으로 만드세요.'
+SET Text = '미니트맨은 [COLOR_POSITIVE_TEXT]탄막 I[ENDCOLOR] 승급을 가지고 시작하므로 [COLOR_POSITIVE_TEXT]사거리[ENDCOLOR] 승급을 해제하는 데 필요한 경험치가 훨씬 적습니다. 따라서 이 승급 계통을 강력히 추천합니다. 무료 [COLOR_POSITIVE_TEXT]탄막 I[ENDCOLOR] 승급 혜택을 받으려면 기존 유닛을 업그레이드하기보다 직접 생산하는 것이 좋습니다.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]지형 페널티 없음[ENDCOLOR] 승급 덕분에 언덕으로 이동한 뒤 같은 턴에 사격할 수 있어, 험난한 지형을 돌파하며 적 유닛에게 선제공격을 가하는 데 활용할 수 있습니다. 가능하면 이들로 적 유닛을 마무리해 [ICON_GOLDEN_AGE] 황금기 점수를 얻고, 주된 약점인 개활지에서의 기마 유닛 교전은 피하세요.'
 WHERE Tag = 'TXT_KEY_UNIT_AMERICAN_MINUTEMAN_STRATEGY';
 
 --------------------
