@@ -36,7 +36,7 @@ SET Text = '도시를 정복한 후 해당 도시의 소유자가 발견한 [COL
 WHERE Tag = 'TXT_KEY_TRAIT_SLAYER_OF_TIAMAT';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_BUILDING_NATIONAL_COLLEGE}을 대체하는 아라비아의 고유 건물입니다. 대체하는{TXT_KEY_BUILDING_NATIONAL_COLLEGE} 의 과학 산출 외에도, {TXT_KEY_BUILDING_ROYAL_LIBRARY_DESC}은 추가[ICON_RESEARCH] 과학과 [ICON_CULTURE] 문화를 생성하며 모든 도서관을 강화합니다. 세 개의 [ICON_GW_WRITING] 작가 슬롯을 가지고, [ICON_GW_WRITING] 걸작 문학 한 개와 도서관을 도시에 제공하며 더 이른 시기에 건설할 수 있습니다. 모든 도서관에 보너스를 제공하고, 모든 도시의 유닛이 [ICON_GW_WRITING] 걸작 문학의 개수에 비례해 경험치 보너스를 받습니다. (최대 45) {TXT_KEY_BUILDING_NATIONAL_COLLEGE}와 달리, {TXT_KEY_BUILDING_ROYAL_LIBRARY_DESC}는 [COLOR_CYAN]{TXT_KEY_TECH_WRITING_TITLE}[ENDCOLOR] 연구 시 생산할 수 있고, {TXT_KEY_BUILDING_LIBRARY}를 요구하는 대신 무료로 제공합니다.'
+SET Text = '왕립 도서관의 보너스 [ICON_RESEARCH] 과학은 인구에 비례하므로, 보통 수도처럼 인구가 많은 도시에 건설하는 것이 좋습니다. 건설한 뒤에는 모든 도서관의 [ICON_RESEARCH] 과학 산출량을 크게 높여 주므로 모든 도시에 도서관을 우선적으로 지으세요.[NEWLINE][NEWLINE]적 도시 정복을 포함해 가능한 모든 수단으로 [ICON_GW_WRITING] 걸작 문학을 수집하면 어느 도시에서 생산하는 유닛이든 상당한 경험치 보너스를 얻습니다. 이는 걸작마다 추가 [ICON_RESEARCH] 과학을 제공하는 고유 능력과도 잘 어우러집니다. [ICON_GW_WRITING] 걸작 문학을 최대치인 9개까지 모을 수 있다면 유닛이 보통 1~2개의 추가 승급을 달고 생산되므로 중·후반까지 군사력이 탄탄하게 성장합니다.[NEWLINE][NEWLINE]초반에는 두 가지 기술 경로 중 하나를 선택할 수 있습니다. 왕립 도서관을 빠르게 올리거나, 공성탑과 철제 전차로 초반 러시를 노리는 것입니다. 가장 중요한 판단 기준은 이웃 문명과 얼마나 가까운지입니다.'
 WHERE Tag = 'TXT_KEY_BUILDING_ROYAL_LIBRARY_STRATEGY';
 
 UPDATE Language_ko_KR
@@ -45,7 +45,7 @@ SET Text = '가능한 테마 보너스:
 WHERE Tag = 'TXT_KEY_BUILDING_ROYAL_LIBRARY_HELP';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_UNIT_ASSYRIAN_SIEGE_TOWER}의 고유 지원 유닛입니다. [NEWLINE][NEWLINE]{TXT_KEY_UNIT_ASSYRIAN_SIEGE_TOWER}이 도시에 인접한다면, 모든 유닛이 도시를 공격할 때 강력한 전투력 보너스를 얻습니다. 도시에서 두 타일 떨어져 있다면 이 효과는 절반이 됩니다. 또한 이 유닛은 더욱 멀리 볼 수 있고, 주변 유닛의 회복을 빠르게 합니다. [COLOR_NEGATIVE_TEXT]하지만 스스로를 보호할 수 없습니다.[ENDCOLOR] 온 힘을 다해 공성탑을 보호하십시오! {TXT_KEY_UNIT_ASSYRIAN_SIEGE_TOWER}을 근거리 또는 원거리 유닛으로 보호하며 목표물에 도달하십시오. 도시가 더욱 빨리 함락될 것입니다.[NEWLINE][NEWLINE]이 유닛은 퇴보되지 않습니다. 한 번에 둘을 넘는 공성탑을 가질 수 없습니다.'
+SET Text = '공성탑이 도시에 인접하면 도시를 공격하는 모든 아군 유닛에 큰 전투력 보너스를 부여합니다. 도시에서 두 타일 떨어져 있다면 이 효과는 절반이 됩니다. 시야가 더 넓고 주변 유닛의 회복 속도를 높여 줍니다. 스스로 공격하거나 방어할 수 없으므로 반드시 보호해야 합니다. 이 유닛은 구식이 되지 않으며, 한 번에 공성탑을 2기까지만 보유할 수 있습니다.[NEWLINE][NEWLINE]초반에 공성탑을 생산해 철제 전차와 조합하면 도시를 빠르게 포위·정복해 고유 능력과 시너지를 낼 수 있습니다. 매 턴이 끝날 때 추가 회복 효과를 받을 수 있는 유닛 위나 인접 타일에 공성탑을 배치하세요.[NEWLINE][NEWLINE]공성탑은 경험치를 쌓지 않으므로 50% 경험치 페널티가 문제 되지 않습니다. 따라서 [ICON_GOLD] 골드로 구매하는 것도 고려해 보세요.'
 WHERE Tag = 'TXT_KEY_UNIT_ASSYRIAN_SIEGE_TOWER_STRATEGY';
 
 --------------------
