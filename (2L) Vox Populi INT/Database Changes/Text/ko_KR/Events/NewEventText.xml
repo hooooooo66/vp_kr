@@ -1477,7 +1477,7 @@
 			<Text>[ICON_GREAT_WORK] 걸작 훔치기</Text>
 		</Row>
 		<Row Tag="TXT_KEY_ESPIONAGE_EVENT_CHOICE_STEAL_GW_PEDIA">
-			<Text>목표 도시에서 무작위로 [ICON_GREAT_WORK] 걸작을 훔칩니다.[NEWLINE][ICON_CAPITAL] 수도여야 합니다.[NEWLINE]95% 식별 확률 / 75% 처치 확률</Text>
+			<Text>목표 도시에서 무작위로 [ICON_GREAT_WORK] 걸작을 훔칩니다.[NEWLINE]95% 식별 확률 / 75% 처치 확률</Text>
 		</Row>
 		<Row Tag="TXT_KEY_ESPIONAGE_EVENT_CHOICE_STEAL_GW_HELP">
 			<Text>목표 도시의 무작위 [ICON_GREAT_WORK] 걸작을 훔칩니다.</Text>
@@ -1490,7 +1490,7 @@
 			<Text>[ICON_RESEARCH] 기술 훔치기</Text>
 		</Row>
 		<Row Tag="TXT_KEY_ESPIONAGE_EVENT_CHOICE_STEAL_TECH_PEDIA">
-			<Text>목표 제국이 알고 있는 무작위 기술을 해제합니다.[NEWLINE]5% 식별 확률 / 95% 처치 확률</Text>
+			<Text>목표 제국이 알고 있는 무작위 기술을 해제합니다.[NEWLINE][ICON_CAPITAL] 수도여야 합니다.[NEWLINE]5% 식별 확률 / 95% 처치 확률</Text>
 		</Row>
 		<Row Tag="TXT_KEY_ESPIONAGE_EVENT_CHOICE_STEAL_TECH_HELP">
 			<Text>목표 제국이 알고 있는 무작위 기술을 해제합니다.</Text>
