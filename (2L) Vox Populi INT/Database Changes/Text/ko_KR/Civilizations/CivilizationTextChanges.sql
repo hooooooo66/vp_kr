@@ -158,11 +158,11 @@ SET Text = '다른 누구도 혜택을 받을 수 없는 고유의 [COLOR_POSITI
 WHERE Tag = 'TXT_KEY_TRAIT_FAITH_FROM_NATURE';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_BUILDING_CIRCUS}를 대체하는 켈트의 고유 건물입니다. {TXT_KEY_BUILDING_CEILIDH_HALL}은 {TXT_KEY_BUILDING_CIRCUS}의 보너스에 더해 [ICON_CULTURE] 문화를 더 많이 제공하며, 국왕 경축일의 길이를 증가시키고, 그 동안 문화와 생산을 제공합니다.  걸작 음악 슬롯을 가지고 있습니다.'
+SET Text = '연회장은 서커스의 보너스에 더해 [ICON_CULTURE] 문화를 더 많이 제공하고 "국왕 경축일" 기간을 늘려 주며, [ICON_CULTURE] 문화와 [ICON_PEACE] 신앙을 생성합니다. 또한 음악가 슬롯을 포함하고 있습니다.[NEWLINE][NEWLINE]켈트의 고유 종교관 교리는 이 건물을 더욱 강화합니다.'
 WHERE Tag = 'TXT_KEY_BUILDING_CEILIDH_HALL_STRATEGY';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_UNIT_CELT_PICTISH_WARRIOR}는 {TXT_KEY_UNIT_SPEARMAN}를 대체하는 켈트의 고유 유닛입니다. 언덕, 설원, 툰드라에서 빠르고 강해집니다. [ICON_MOVES] 이동력 소모 없이 약탈할 수 있습니다. 적 처치 시 [ICON_PEACE] 신앙을 얻습니다. {TXT_KEY_UNIT_SPEARMAN}보다 이르게, [COLOR_CYAN]{TXT_KEY_TECH_MINING_TITLE}[ENDCOLOR] 개발 시 사용할 수 있습니다. 하지만, {TXT_KEY_PROMOTION_FORMATION_1} 승급이 없어 기마 유닛에 취약합니다.'
+SET Text = '픽트족 전사는 언덕, 툰드라, 설원에서 더 잘 이동하고 싸우며, [ICON_MOVES] 이동력 소모 없이 타일을 약탈할 수 있고, 적 유닛 처치 시 [ICON_PEACE] 신앙을 얻습니다. 창병보다 이르게 [COLOR_CYAN]채광[ENDCOLOR] 연구 시 사용할 수 있지만, [COLOR_POSITIVE_TEXT]진형 I[ENDCOLOR] 승급을 가지고 시작하지 않아 기마 유닛에 취약합니다.'
 WHERE Tag = 'TXT_KEY_UNIT_CELT_PICTISH_WARRIOR_STRATEGY';
 
 --------------------
