@@ -177,7 +177,7 @@ SET Text = '[ICON_GREAT_WORK]걸작을 제작하거나 도시를 획득하면 5�
 WHERE Tag = 'TXT_KEY_TRAIT_ART_OF_WAR';
 
 UPDATE Language_ko_KR
-SET Text = '연노병은 [COLOR_POSITIVE_TEXT]병참[ENDCOLOR] 승급 덕분에 턴당 두 번 공격할 수 있습니다. 이동할 필요가 없을 때 큰 피해를 입히거나, 첫 번째 공격이 일반 유닛처럼 이동력을 모두 소모하지 않으므로 공격 후 이동하는 데 활용할 수 있습니다. 덕분에 뛰어난 유연성을 발휘하며 다른 원거리 유닛보다 훨씬 활발하게 유닛을 순환 배치할 수 있습니다.'
+SET Text = '연노병은 [COLOR_POSITIVE_TEXT]병참[ENDCOLOR] 승급 덕분에 턴당 두 번 공격할 수 있습니다. 한 턴에 두 번 공격해 큰 피해를 입히거나, 첫 번째 공격이 이동력을 모두 소모하지 않으므로 공격 후 위치를 재조정하는 데 활용할 수 있습니다. 덕분에 뛰어난 유연성을 발휘하며 다른 원거리 유닛보다 훨씬 활발하게 유닛을 순환 배치할 수 있습니다.'
 WHERE Tag = 'TXT_KEY_UNIT_CHINESE_CHUKONU_STRATEGY';
 
 --------------------
