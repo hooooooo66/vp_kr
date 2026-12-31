@@ -3784,6 +3784,467 @@
 			<Text>{1_Civ}{1: plural 1?은; 2?는;} 당신이 이 타일 주변을 탐험하길 바랍니다.</Text>
 		</Row>
 
+		<!-- Worker Planner -->
+		<Row Tag="TXT_KEY_WP_TITLE">
+			<Text>노동자 계획</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_TAB_IMPROVEMENTS">
+			<Text>타일 시설</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_TAB_ROUTES">
+			<Text>도로</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_STATUS">
+			<Text>상태 색상 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_STATUS_TT">
+			<Text>노동자가 그 타일에서 할 일에 따라 타일에 색을 칠합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_BUILT">
+			<Text>완성된 타일 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_BUILT_TT">
+			<Text>계획한 타일 시설이 이미 건설된 타일에도 색을 칠합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_ICONS">
+			<Text>타일 시설 아이콘 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_ICONS_TT">
+			<Text>각 타일에 무엇이 건설될지 표시합니다. 당신의 계획은 테두리와 우선순위가 함께 표시되고, AI의 선택은 흐리게 표시됩니다. 시야 안의 타일만 표시됩니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SELECT_TILE">
+			<Text>타일을 클릭해 그곳에 건설할 것을 계획하세요.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_HILLS">
+			<Text>언덕</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_MOUNTAIN">
+			<Text>산</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NOTHING">
+			<Text>없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_AI_INTERIM">
+			<Text>(그때까지는 {1_Improvement})</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NO_PLAN">
+			<Text>계획 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PLAN">
+			<Text>{1_Improvement} (내 계획)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PLAN_PRIORITY">
+			<Text>{1_Improvement} (내 계획, 우선순위 {2_Num})</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PLAN_AI">
+			<Text>{1_Improvement} (AI)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PLAN_LEAVE_AS_IS">
+			<Text>그대로 두기 (내 계획)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS">
+			<Text>상태: {1_Status}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PRIORITY">
+			<Text>우선순위:</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PRIORITY_NONE">
+			<Text>없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PRIORITY_TT">
+			<Text>우선순위가 있는 계획은 AI가 원하는 어떤 것보다 먼저, 우선순위가 높은 순서대로 건설됩니다. 우선순위가 없는 계획은 AI의 선택과 함께 건설됩니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LOCK">
+			<Text>그동안 다른 것은 건설하지 않기</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LOCK_TT">
+			<Text>계획한 타일 시설을 아직 건설할 수 없으면, 노동자는 기다리는 동안 이 타일에 아무것도 건설하지 않습니다.[NEWLINE]이 옵션을 끄면 건설할 수 있을 때까지 임시로 다른 것을 건설할 수 있습니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SECTION_NORMAL">
+			<Text>타일 시설</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SECTION_GP">
+			<Text>위인 타일 시설</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_OPTION_CURRENT">
+			<Text>현재 타일 시설</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_OPTION_REQUIRES">
+			<Text>{1_Tech} 필요</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_OPTION_NOT_NOW">
+			<Text>지금은 건설할 수 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_REASON_NO_TWO_ADJACENT">
+			<Text>계획되거나 건설된 다른 {1_Improvement} 옆에는 건설할 수 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_REASON_X_ADJACENT">
+			<Text>인접한 {2_Improvement} {1_Num}개를 먼저 건설해야 함</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_OPTION_AI">
+			<Text>AI 선택</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_OPTION_SCORE_TT">
+			<Text>AI가 이 타일 시설을 여기에 얼마나 가치 있게 보는지입니다. 나중에야 효과가 나는 것은 1/3만 계산합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_YIELDS">
+			<Text>예상 타일 산출량: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_YIELDS_UNUSED">
+			<Text>계산 안 함, 이 타일에서 일할 도시가 없을 것 같음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_FORT">
+			<Text>국경에서 떨어진 요새, 산출량 절반만 계산: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_WOODLAND">
+			<Text>빠른 이동을 위한 숲: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_SPAWN_YIELDS">
+			<Text>근처에 생성될 수 있는 자원의 산출량: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_NEIGHBORS">
+			<Text>일하고 있는 인접 타일의 산출량: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_NEIGHBORS_UNWORKED">
+			<Text>아직 일하지 않는 인접 타일의 산출량: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_ADJACENCY">
+			<Text>계획된 인접 타일과의 인접 보너스: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_FUTURE">
+			<Text>앞으로의 기술과 정책으로 얻을 산출량: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_KEEP">
+			<Text>이미 건설된 것 유지: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_CLAIM">
+			<Text>타일 획득: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_THEFT_BLOCK">
+			<Text>타일을 빼앗기지 않도록 보호: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_THEFT_RISK">
+			<Text>이웃이 타일을 획득해 잃을 수 있음: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_GREAT_PERSON_RATE">
+			<Text>위인 출현율: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_CHOP">
+			<Text>지형 특성 제거로 얻는 생산: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_DOMAIN">
+			<Text>유닛 생산과 경험치: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_RESOURCE">
+			<Text>자원 연결: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_MONOPOLY">
+			<Text>자원 독점: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_ROUTE">
+			<Text>계획된 도로와 맞지 않음: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_RANDOM_RESOURCE">
+			<Text>자원을 발견할 확률: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_SPAWN_CLAIM">
+			<Text>생성되는 자원이 타일을 획득할 수 있음: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_DEFENSE">
+			<Text>방어: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_COMBAT_BONUS">
+			<Text>근처 유닛의 전투 보너스: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_CANAL">
+			<Text>운하: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_CULTURE_BOMB">
+			<Text>주변 타일 획득: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_MAINTENANCE">
+			<Text>유지비: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_OTHER">
+			<Text>기타: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_TOTAL">
+			<Text>합계: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_RANK">
+			<Text>다른 타일과 비교한 건설 순서: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_RANK_LOCAL">
+			<Text>이 타일에만 해당하는 요소 제외: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_RANK_GAIN">
+			<Text>큰 산출량 증가: {1_Num}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SCORE_GREAT_PERSON">
+			<Text>순위: {2_Num} (주변 손실 {1_Num})</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_CLEAR_PLAN">
+			<Text>계획 지우기</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_CLEAR_PLAN_TT">
+			<Text>여기에 무엇을 건설할지 AI가 정하게 합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LEAVE_AS_IS">
+			<Text>그대로 두기</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LEAVE_AS_IS_TT">
+			<Text>노동자가 이 타일에 아무것도 건설하거나 교체하지 않습니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_HINT">
+			<Text>마우스 오른쪽 버튼으로 드래그해 이 계획을 다른 타일에 복사할 수 있습니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_CLEAR_ALL_PLANS">
+			<Text>전체 지우기</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_CLEAR_ALL_PLANS_TT">
+			<Text>당신의 타일 시설 계획을 모두 지웁니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_NONE">
+			<Text>계획 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_BUILT">
+			<Text>건설됨</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_IN_PROGRESS">
+			<Text>건설 중</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_ASSIGNED">
+			<Text>노동자 이동 중</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_QUEUED">
+			<Text>노동자 대기 중</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_SUGGESTED">
+			<Text>노동자 중 한 명에게 제안됨</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_PRIORITY">
+			<Text>내 우선순위</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_HIGH">
+			<Text>곧 건설됨</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_LOW">
+			<Text>나중에 건설됨</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_NOT_YET">
+			<Text>아직 건설할 수 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_BLOCKED">
+			<Text>건설되지 않음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_OUTSIDE_BORDERS">
+			<Text>국경 안에 있어야 함</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_LOCKED">
+			<Text>그대로 둠</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_CITY_CONNECTIONS">
+			<Text>도시 연결 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_ROAD_PLANS">
+			<Text>내 도로 계획 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_EXPLAIN_AUTOMATED_ROUTES">
+			<Text>AI 도로 계획 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_ROAD_PLANS_TT">
+			<Text>같은 타일에서는 AI의 계획 대신 당신의 도로 계획이 표시됩니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_MAIN">
+			<Text>AI 주요 도로</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_SHORTCUT">
+			<Text>AI 지름길 도로</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_STRATEGIC">
+			<Text>AI 전략 도로</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_AI_NONE">
+			<Text>AI 도로 계획 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_CONNECTION">
+			<Text>도시 연결</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_IS_CONNECTION">
+			<Text>도시 연결의 일부</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_NONE">
+			<Text>도로 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_YOUR_PLAN">
+			<Text>내 계획: {1_Plan}</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_PILLAGED">
+			<Text>{1_Route} (약탈됨)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SELECT_TILE_ROUTE">
+			<Text>타일을 클릭해 그곳의 도로를 계획하세요.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_PLAN_NONE">
+			<Text>계획 없음</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ROUTE_PLAN_NONE_TT">
+			<Text>여기에 도로를 건설할지 AI가 정합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_DRAW_ROAD_PLAN">
+			<Text>도로 계획</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_DRAW_ROAD_PLAN_TT">
+			<Text>AI가 도로를 계획할 수 있고, 기존 도로를 제거하지 않는 타일입니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_DRAW_PRIORITY_ROUTE">
+			<Text>우선 도로</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_DRAW_PRIORITY_ROUTE_TT">
+			<Text>노동자가 AI가 원하는 어떤 것보다 먼저 이 타일들에 도로를 건설합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_DRAW_NO_BUILD_ZONE">
+			<Text>건설 금지 구역</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_DRAW_NO_BUILD_ZONE_TT">
+			<Text>AI가 이 타일들에 도로를 계획하지 않고, 있는 도로는 제거합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_WHOLE_MAP_ACTIONS">
+			<Text>지도 전체</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ALL_NO_BUILD">
+			<Text>모든 타일을 건설 금지 구역으로</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ALL_RESET">
+			<Text>도로 계획 모두 지우기</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_TAB_SETTINGS">
+			<Text>설정</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_DISABLED">
+			<Text>건설 안 함, 설정에서 내 계획만 허용함</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STATUS_CHANGED">
+			<Text>AI 선택 변경됨</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SETTINGS_MAP">
+			<Text>지도</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_AI_CHOICES">
+			<Text>AI 선택 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_AI_CHOICES_TT">
+			<Text>당신의 계획이 없는 곳에 AI가 무엇을 건설하려는지 표시합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_PLANS">
+			<Text>내 계획 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_PLANS_TT">
+			<Text>당신이 계획한 타일 시설을 표시합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_GREAT_PERSON">
+			<Text>위인 제안 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_GREAT_PERSON_TT">
+			<Text>AI가 위인 타일 시설 건설을 제안하는 곳을 표시합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_INTERIM">
+			<Text>그동안 건설할 것 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_INTERIM_TT">
+			<Text>계획하거나 선택한 타일 시설을 건설할 수 있을 때까지 노동자가 건설하는 것을 작은 아이콘으로 표시합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_SCORES">
+			<Text>AI 점수 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_SCORES_TT">
+			<Text>AI가 각 선택지를 얼마나 가치 있게 보는지 표시합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_CHANGES">
+			<Text>지난 턴 이후 변경 표시</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SHOW_CHANGES_TT">
+			<Text>지난 턴 시작 이후 AI의 선택이 바뀐 타일에 테두리를 표시합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ONLY_CITY">
+			<Text>선택한 타일의 도시만</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_ONLY_CITY_TT">
+			<Text>선택한 타일이 속한 도시의 타일만 표시합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SETTINGS_BUILDERS">
+			<Text>자동화 노동자</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SETTINGS_BUILDERS_TT">
+			<Text>게임과 함께 저장됩니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PLANS_ONLY">
+			<Text>내 계획만 건설</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_PLANS_ONLY_TT">
+			<Text>노동자가 당신이 계획한 타일 시설, 도로, 수리만 합니다. AI의 선택은 계속 제안으로 표시됩니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_COMMIT_GREAT_PERSONS">
+			<Text>위인 제안 자리 예약</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_COMMIT_GREAT_PERSONS_TT">
+			<Text>끄기: 위인 제안은 표시만 됩니다. 노동자는 제안된 타일을 다른 타일과 똑같이 취급하며 타일 시설을 건설할 수 있습니다.[NEWLINE]켜기: 노동자는 각 제안을 당신의 계획처럼 취급합니다. 위인을 위해 타일을 비워 두고, 위인 타일 시설에 맞게 주변 타일을 선택합니다.[NEWLINE]직접 계획한 위인 타일 시설은 항상 예약됩니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LUXURIES_FIRST">
+			<Text>사치 자원 먼저 연결</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LUXURIES_FIRST_TT">
+			<Text>노동자가 당신의 우선순위 계획을 제외한 어떤 것보다 먼저 사치 자원을 연결합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STRATEGICS_FIRST">
+			<Text>전략 자원 먼저 연결</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_STRATEGICS_FIRST_TT">
+			<Text>노동자가 당신의 우선순위 계획을 제외한 어떤 것보다 먼저 전략 자원을 연결합니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SAFE_AUTOMATION">
+			<Text>타일 시설 교체 안 함</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SAFE_AUTOMATION_TT">
+			<Text>당신이 계획하지 않는 한, 노동자가 기존 타일 시설을 교체하거나 도로를 제거하지 않습니다. 게임 옵션과 같습니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LEAVE_FORESTS">
+			<Text>숲과 정글 남기기</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_LEAVE_FORESTS_TT">
+			<Text>당신이 계획하지 않는 한, 노동자가 숲과 정글을 제거하지 않습니다. 게임 옵션과 같습니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_SETTINGS_NOTIFY">
+			<Text>알림</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NOTIFY_UNLOCKED_OPTION">
+			<Text>계획을 건설할 수 있게 되었을 때</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NOTIFY_UNLOCKED_OPTION_TT">
+			<Text>턴 시작 시, 기다려야 했던 계획된 타일 시설을 이제 건설할 수 있으면 알려 줍니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NOTIFY_BLOCKED_OPTION">
+			<Text>계획을 더 이상 건설할 수 없을 때</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NOTIFY_BLOCKED_OPTION_TT">
+			<Text>턴 시작 시, 노동자가 계획된 타일 시설을 더 이상 건설하지 않게 되면 알려 줍니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NOTIFY_UNLOCKED">
+			<Text>노동자 계획: 이제 {1_Improvements} 건설 가능</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_NOTIFY_BLOCKED">
+			<Text>노동자 계획: 더 이상 {1_Improvements} 건설 불가</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_CLEAR_CITY_PLANS">
+			<Text>도시 계획 지우기</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_CLEAR_CITY_PLANS_TT">
+			<Text>{1_City}의 타일 시설 계획을 모두 지웁니다.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WP_CLEAR_CITY_PLANS_NONE_TT">
+			<Text>당신의 도시에 속한 타일을 선택하면 그곳의 타일 시설 계획을 모두 지울 수 있습니다.</Text>
+		</Row>
+
 		<!-- Path node -->
 		<Row Tag="TXT_KEY_PATHFINDING_ENDING_MOVE_EARLY">
 			<Text>[COLOR_NEGATIVE_TEXT]이동력 남음[ENDCOLOR]</Text>
