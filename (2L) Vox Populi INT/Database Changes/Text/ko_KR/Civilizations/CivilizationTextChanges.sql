@@ -71,7 +71,7 @@ SET Text = '적 유닛을 처치할 때 [ICON_STRENGTH] 전투력의 150%만큼 
 WHERE Tag = 'TXT_KEY_TRAIT_CULTURE_FROM_KILLS';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_UNIT_AZTEC_JAGUAR}는 아즈텍의 고유 유닛으로 {TXT_KEY_UNIT_WARRIOR}를 대체합니다. 더 강하며, 숲 또는 정글에서 특히 더 강합니다. 적 처치 시 회복합니다.'
+SET Text = '재규어 전사는 체력이 50% 이하인 유닛을 공격할 때 큰 보너스를 받습니다. 적 유닛 처치 시 대량의 체력을 회복하는 능력과 결합되어 전선에서 부상당한 적을 마무리하는 데 완벽합니다. 따라서 원거리 유닛으로 먼저 적의 체력을 깎아 두면 큰 이점을 얻습니다. [ICON_RES_IRON] 철을 요구하지 않으므로 재규어 전사를 대량 생산해 적을 압도하고, 유닛 처치 시 산출량을 얻으며 전쟁 승리로 [ICON_GOLDEN_AGE] 황금기를 발동하는 고유 능력을 적극 활용할 수 있습니다.'
 WHERE Tag = 'TXT_KEY_UNIT_AZTEC_JAGUAR_STRATEGY';
 
 --------------------
