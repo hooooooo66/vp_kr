@@ -3559,6 +3559,9 @@
 		<Row Tag="TXT_KEY_DIPLO_BLOCKED_LOCKED_INTO_WAR">
 			<Text>다른 지도자와의 거래에 의해 할 수 없습니다.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_DIPLO_BLOCKED_MINOR_RECENTLY_ATTACKED">
+			<Text>최근 이 도시 국가를 공격했기 때문에 앞으로 {1_Num}턴 동안 평화 협정을 맺을 수 없습니다.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_DIPLO_BLOCKED_DIPLOMACY">
 			<Text>당신과 우호 선언 또는 방어 조약을 맺은 문명이 이 문명과도 방어 조약을 맺었습니다.</Text>
 		</Row>
