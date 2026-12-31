@@ -60,7 +60,7 @@ SET Text = '[ICON_CITY_STATE] 도시 국가 퀘스트 보상이 [COLOR_POSITIVE_
 WHERE Tag = 'TXT_KEY_TRAIT_ANNEX_CITY_STATE';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_UNIT_AUSTRIAN_HUSSAR}는{TXT_KEY_UNIT_CUIRASSIER}를 대체하는 오스트리아의 고유 유닛입니다. 더 빠르고, 더 멀리 보며 ZOC를 무시합니다. 또한 약간의 공격 보너스가 있습니다.'
+SET Text = '후사르는 [COLOR_POSITIVE_TEXT]전격전[ENDCOLOR] 승급 덕분에 추가 이동력을 얻고 통제 구역(ZOC)을 무시합니다. 덕분에 적 유닛과 인접한 거의 모든 빈 타일에 도달하고도 후퇴할 수 있어 뛰어난 측면 공격 유닛으로 활약합니다. 승급으로 측면 공격 피해 보너스를 얻은 기마 유닛들과 함께 운용하세요.'
 WHERE Tag = 'TXT_KEY_UNIT_AUSTRIAN_HUSSAR_STRATEGY';
 
 --------------------
