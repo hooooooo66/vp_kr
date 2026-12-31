@@ -237,7 +237,7 @@ SET Text = '정책 계열을 완성하거나 교리를 채택하거나 또는 �
 WHERE Tag = 'TXT_KEY_TRAIT_BONUS_AGAINST_TECH';
 
 UPDATE Language_ko_KR
-SET Text = '{TXT_KEY_BUILDING_MONUMENT_DESC}를 대체하는 에티오피아의 고유 건물입니다. {TXT_KEY_BUILDING_STELE}는 {TXT_KEY_BUILDING_MONUMENT_DESC}의 보너스에 더해, {TXT_KEY_BUILDING_SHRINE}처럼 [ICON_PEACE] 신앙을 생성합니다. 또한 새로운 기술을 발견할 때마다 [ICON_GOLDEN_AGE] 황금기를 앞당겨, 고유 능력과 선순환을 이룹니다.'
+SET Text = '스텔레는 [ICON_CULTURE] 문화뿐만 아니라 [ICON_PEACE] 신앙도 생성합니다. 따라서 거의 항상 스텔레를 먼저 건설한 뒤 성소 건설을 미루거나, 둘 다 지어 종교 창시를 앞당길 수 있습니다. 또한 새로운 기술을 발견할 때마다 [ICON_GOLDEN_AGE] 황금기를 앞당겨, 고유 능력과 선순환을 이룹니다. 이 보너스들은 모두 보유한 도시 수에 비례하므로, 이 매우 이른 시기의 고유 요소를 최대한 활용하려면 빠르게 확장하는 것이 좋습니다.'
 WHERE Tag = 'TXT_KEY_BUILDING_STELE_STRATEGY';
 
 --------------------
