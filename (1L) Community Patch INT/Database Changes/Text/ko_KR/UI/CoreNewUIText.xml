@@ -1520,6 +1520,12 @@
 		<Row Tag="TXT_KEY_PRODUCTION_BUILDING_LOCAL_RESOURCE_OR">
 			<Text>다음 자원 중 하나가 이 도시에 연결되어야 함: {1_Resources}</Text>
 		</Row>
+		<Row Tag="TXT_KEY_PRODUCTION_BUILDING_LOCAL_IMPROVEMENT_OR">
+			<Text>도시는 다음 시설 중 하나가 있는 타일을 소유해야 함: [COLOR_PLAYER_DARK_GREEN_TEXT]{1_Improvements}[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PRODUCTION_BUILDING_LOCAL_RESOURCE_OR_IMPROVEMENT_OR">
+			<Text>다음 자원 중 하나가 이 도시에 연결되어야 하거나: {1_Resources}, 도시는 다음 시설 중 하나가 있는 타일을 소유해야 함: [COLOR_PLAYER_DARK_GREEN_TEXT]{2_Improvements}[ENDCOLOR]</Text>
+		</Row>
 		<Row Tag="TXT_KEY_PRODUCTION_BUILDING_LOCAL_RESOURCE_AND">
 			<Text>다음의 모든 자원은 이 도시에 연결되어야 함: {1_Resources}</Text>
 		</Row>
@@ -2277,6 +2283,9 @@
 		</Row>
 		<Row Tag="TXT_KEY_NO_ACTION_BUILDING_LOCAL_FEATURE">
 			<Text>[NEWLINE]도시 주변 {1_FeatureName:textkey} 필요</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NO_ACTION_BUILDING_LOCAL_IMPROVEMENT">
+			<Text>[NEWLINE]도시 주변 {1_ImprovementName:textkey} 필요</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NO_ACTION_BUILDING_NEED_MONOPOLY">
 			<Text>[NEWLINE]{2_ResourceIcon} {1_ResourceName:textkey}의 국제적 독점이 필요합니다. 당신은 현재 {3_Percent}%를 점유하고 있습니다.</Text>
